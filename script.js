@@ -173,3 +173,5 @@ cityInput.addEventListener("keydown", (event) => {
 
 // Load default city's weather
 getWeather("Bhubaneswar");
+
+// Testing Git change tracking
