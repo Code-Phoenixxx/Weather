@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>My Weather Dashboard</h1>
+
+    <p>Get real-time weather updates from anywhere in the world.</p>
+
+    <!-- City Search -->
+    <div class="search-container">
+
+        <input
+            type="text"
+            id="city-input"
+            placeholder="Enter city name..."
+        >
+
+        <button id="search-button">Search</button>
+
+    </div>
+
+    <!-- Weather Information -->
+    <div class="weather-container">
+
+        <div class="weather-card">
+
+            <h2 id="city">Bhubaneswar</h2>
+
+            <h3 id="temperature">Loading...</h3>
+
+            <p id="condition">Fetching weather...</p>
+
+            <p id="humidity">Humidity: --</p>
+
+            <p id="wind">Wind Speed: --</p>
+
+            <p id="feels-like">Feels Like: --</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
