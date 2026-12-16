@@ -174,4 +174,5 @@ cityInput.addEventListener("keydown", (event) => {
 // Load default city's weather
 getWeather("Bhubaneswar");
 
-// Testing Git change tracking
+// Feature branch: weather icons development
+console.log("Weather icons feature is under development.");
